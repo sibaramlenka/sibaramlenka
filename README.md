@@ -94,9 +94,6 @@
 
 ### Current Learning Focus
 
-![Deep Learning Fundamentals](https://img.shields.io/badge/Deep_Learning_Fundamentals-7C3AED?style=for-the-badge)
-![Neural Networks](https://img.shields.io/badge/Neural_Networks-06B6D4?style=for-the-badge)
-![CNNs](https://img.shields.io/badge/CNNs-EC4899?style=for-the-badge)
 ![Generative AI](https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge)
 ![RAG Systems](https://img.shields.io/badge/RAG_Systems-0EA5E9?style=for-the-badge)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-F97316?style=for-the-badge)
@@ -187,8 +184,6 @@ Repository: https://github.com/sibaramlenka/driver-drowsiness-detection
 
 ### Exploring
 
-- Deep learning fundamentals and neural networks
-- Convolutional Neural Networks (CNNs)
 - Generative AI workflows and LLM applications
 - Retrieval-Augmented Generation (RAG)
 - AI agent design and tool-based workflows
