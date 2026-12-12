@@ -5,10 +5,10 @@
 </div>
 
 <p align="center">
-  <strong>Computer Science undergraduate</strong> passionate about <strong>Artificial Intelligence</strong>, <strong>Machine Learning</strong>, and <strong>Deep Learning</strong>.<br>
-  I enjoy transforming ideas into practical AI applications and continuously strengthening my skills through hands-on projects.<br>
-  Expected graduation: <strong>2027</strong> • Based in <strong>Ongole, Andhra Pradesh, India</strong><br>
-  Open to <strong>AI/ML internships</strong> and <strong>entry-level software opportunities</strong> related to AI.
+  <strong>Final-year B.Tech Computer Science student</strong> aspiring to build a career in <strong>Artificial Intelligence</strong> and <strong>Machine Learning</strong>.<br>
+  I build end-to-end ML applications with hybrid transformer-based models, predictive analytics, model explainability and API integration.<br>
+  Expected graduation: <strong>2027</strong> • Based in <strong>Visakhapatnam, India</strong><br>
+  Open to <strong>entry-level AI/ML engineering roles</strong> and <strong>AI/ML internships</strong>.
 </p>
 
 <p align="center">
@@ -20,20 +20,19 @@
 
 ## 👨‍💻 About Me
 
-- Pursuing a B.Tech in Computer Science and Engineering at Rajiv Gandhi University of Knowledge Technologies (IIIT Ongole).
-- Interested in AI, ML, Deep Learning, Generative AI, AI agents, and practical software development.
-- Building projects focused on prediction systems, preprocessing, model evaluation, and intelligent applications.
-- Improving my Python and ML fundamentals through project-based learning and experimentation.
+- Pursuing a B.Tech in Computer Science and Engineering at Rajiv Gandhi University of Knowledge Technologies (IIIT Ongole), CGPA 8.93/10.
+- Interested in AI, ML, NLP, explainable AI, MLOps, and practical software development.
+- Built CodePulse AI (CodeBERT + XGBoost) and PlacementPro AI for student placement prediction.
+- Exploring Generative AI basics such as LLM APIs, RAG, and prompt engineering.
 
 ---
 
 ## ✨ Professional Summary
 
-- Computer Science student with a strong interest in machine learning, deep learning, and applied AI.
-- Working on projects involving data preprocessing, feature engineering, model training, and evaluation.
-- Building practical systems that combine ML workflows with user-friendly interfaces and real-world problem solving.
-- Exploring LLM APIs, RAG-based systems, and AI agent patterns as part of my learning journey.
-- Motivated to contribute to AI/ML engineering work and grow through internships, project experience, and continuous learning.
+- Hands-on experience building end-to-end ML applications with hybrid transformer-based models, predictive analytics, model explainability, and API integration.
+- Comfortable with the full workflow: preprocessing, feature engineering, training, evaluation, and deployment with FastAPI, Streamlit, and Docker.
+- Familiar with MLflow experiment tracking and GitHub Actions CI.
+- Seeking an entry-level AI/ML engineering opportunity.
 
 ---
 
@@ -50,17 +49,25 @@
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Data Preprocessing](https://img.shields.io/badge/Data_Preprocessing-5C2D91?style=for-the-badge)
 ![Feature Engineering](https://img.shields.io/badge/Feature_Engineering-1F6FEB?style=for-the-badge)
 ![Classification](https://img.shields.io/badge/Classification-0E7490?style=for-the-badge)
 ![Regression](https://img.shields.io/badge/Regression-10B981?style=for-the-badge)
 ![Model Evaluation](https://img.shields.io/badge/Model_Evaluation-F59E0B?style=for-the-badge)
+![Hyperparameter Tuning](https://img.shields.io/badge/Hyperparameter_Tuning-14B8A6?style=for-the-badge)
+![Imbalanced Learning](https://img.shields.io/badge/Imbalanced_Learning-6D28D9?style=for-the-badge)
 
 ### Deep Learning
 
 ![ANN](https://img.shields.io/badge/Artificial_Neural_Networks-8B5CF6?style=for-the-badge)
 ![CNN](https://img.shields.io/badge/Convolutional_Neural_Networks-EC4899?style=for-the-badge)
 ![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6B6B?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-7C3AED?style=for-the-badge)
+![CodeBERT](https://img.shields.io/badge/CodeBERT-DB2777?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
 ### Generative AI & AI Applications
 
@@ -77,6 +84,13 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0EA5E9?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-7C3AED?style=for-the-badge)
 
 ### Current Learning Focus
 
@@ -85,18 +99,35 @@
 ![CNNs](https://img.shields.io/badge/CNNs-EC4899?style=for-the-badge)
 ![Generative AI](https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge)
 ![RAG Systems](https://img.shields.io/badge/RAG_Systems-0EA5E9?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-F97316?style=for-the-badge)
+![LLM APIs](https://img.shields.io/badge/LLM_APIs-6D28D9?style=for-the-badge)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1) PlacementPro AI
+### 1) CodePulse AI | Git Commit Bug-Risk Prediction System
+
+A hybrid bug-inducing commit risk prediction system.
+
+- Combines 768-dimensional CodeBERT embeddings with 13 numerical commit features using XGBoost.
+- Evaluated with repository-disjoint data splits: 0.8093 ROC-AUC and 0.4025 PR-AUC on the held-out test set.
+- Includes SHAP explainability, batch analysis, and repository-level risk analytics.
+- Built end-to-end with FastAPI, Streamlit, Docker, and MLflow, with automated testing and GitHub Actions CI.
+- Tech stack: Python, PyTorch, CodeBERT, XGBoost, FastAPI, Streamlit, SHAP, MLflow, Docker, GitHub Actions.
+
+Repository: 
+https://github.com/sibaramlenka/CodePulse-AI
+
+---
+
+### 2) PlacementPro AI
 
 A machine learning-based placement readiness and career guidance application built with Python and Streamlit.
 
-- Predicts placement probability using student and career-related features.
-- Includes preprocessing, scaling, and model evaluation steps.
-- Provides strength analysis, personalized career suggestions, and a what-if improvement simulator.
+- Predicts placement probability using student and career-related features, with 76-78% accuracy using a tuned Random Forest classifier.
+- Includes preprocessing, scaling, SMOTE for class imbalance, and model evaluation steps.
+- Provides a feature-importance dashboard, strength analysis, personalized career suggestions, and a real-time What-If simulator.
 - Tech stack: Python, Pandas, NumPy, Scikit-learn, Streamlit, Matplotlib.
 
 Repository: https://github.com/sibaramlenka/PlacementPro_AI  
@@ -104,7 +135,7 @@ Live demo: https://placementproai-jxphpzos87xqhxxxjcfqpl.streamlit.app/
 
 ---
 
-### 2) Driver Drowsiness Detection
+### 3) Driver Drowsiness Detection
 
 A real-time computer vision project to detect fatigue or drowsiness during driving.
 
@@ -114,19 +145,6 @@ A real-time computer vision project to detect fatigue or drowsiness during drivi
 - Tech stack: Python, OpenCV, Dlib, NumPy.
 
 Repository: https://github.com/sibaramlenka/driver-drowsiness-detection
-
----
-
-### 3) MLOps Task
-
-A small MLOps-oriented project focused on a configurable ML workflow and artifact generation.
-
-- Runs a pipeline using a script-based workflow with configuration input.
-- Produces metrics and logs as workflow outputs.
-- Includes support for Docker-based execution.
-- Tech stack: Python, YAML configuration, Docker, ML workflow basics.
-
-Repository: https://github.com/sibaramlenka/mlops-task
 
 ---
 
@@ -148,7 +166,7 @@ Repository: https://github.com/sibaramlenka/mlops-task
 - Bachelor of Technology in Computer Science and Engineering  
   Rajiv Gandhi University of Knowledge Technologies (IIIT Ongole)
 - Expected Graduation: 2027
-- CGPA: 8.7/10
+- CGPA: 8.93/10
 
 ---
 
@@ -159,7 +177,12 @@ Repository: https://github.com/sibaramlenka/mlops-task
 - Python for ML and AI workflows
 - Data preprocessing and feature engineering
 - Model training and evaluation with Scikit-learn
+- Model evaluation and hyperparameter tuning
+- CodeBERT embeddings with XGBoost
+- SHAP explainability
+- FastAPI APIs
 - Streamlit app development
+- Docker, MLflow, and GitHub Actions CI
 - OpenCV for computer vision basics
 
 ### Exploring
@@ -173,7 +196,7 @@ Repository: https://github.com/sibaramlenka/mlops-task
 
 ### Career Objective
 
-I am actively looking for AI/ML internship opportunities and entry-level roles where I can contribute to machine learning, data-driven products, and intelligent application projects.
+I am looking for an entry-level AI/ML engineering role or AI/ML internship where I can design, train, and deploy reliable machine learning solutions.
 
 ---
 
@@ -181,9 +204,9 @@ I am actively looking for AI/ML internship opportunities and entry-level roles w
 
 - GitHub: https://github.com/sibaramlenka
 - LinkedIn: https://www.linkedin.com/in/sibaram-lenka-96020a344
-- Location: Ongole, Andhra Pradesh, India
+- Location: Visakhapatnam, India
 
-> Open to internships, collaborative learning, and AI/ML software opportunities.
+> Open to entry-level AI/ML roles, internships, and collaborative learning.
 
 ---
 
